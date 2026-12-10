@@ -50,20 +50,3 @@ body{font-family:Tajawal,sans-serif;-webkit-print-color-adjust:exact;print-color
 .soc .ic{width:3.7mm;height:3.7mm;border-radius:50%;margin-bottom:.6mm}
 .soc .qr{width:100%;display:block}
 .soc .h{font-size:1.85mm;font-weight:700;color:var(--lilac);margin-top:.6mm;white-space:nowrap}
-
-/* ---------- بطاقة الخصم (عند الطلب فقط) ---------- */
-.disc{background:radial-gradient(110% 130% at 0 0,#5a2478 0,var(--plum) 50%,var(--plum-d) 100%);color:#fff;direction:rtl}
-.disc .frame{position:absolute;inset:2.6mm;border:.25mm solid var(--gold);border-radius:2.4mm}
-.disc .frame:after{content:"";position:absolute;inset:.9mm;border:.15mm solid rgba(201,164,92,.5);border-radius:1.8mm}
-.disc .logo{position:absolute;left:7mm;top:6.5mm;width:9mm}
-.disc .ttl{position:absolute;right:8mm;top:7mm;text-align:right}
-.disc .ttl small{font-size:2.4mm;font-weight:700;color:var(--gold-l);display:block;direction:ltr;text-align:right;letter-spacing:.2em}
-.disc .ttl b{font-size:6.4mm;font-weight:800;line-height:1.1;display:block;margin-top:.6mm}
-.disc .txt{position:absolute;right:8mm;left:8mm;top:18.6mm;font-size:2.9mm;font-weight:500;line-height:1.7;color:var(--lilac-l)}
-.disc .txt b{color:#fff;font-weight:800}
-.disc .price{position:absolute;right:8mm;bottom:7.4mm;display:flex;align-items:stretch;direction:ltr;border-radius:1.6mm;overflow:hidden}
-.disc .price .a{background:var(--gold);color:var(--plum-d);padding:1mm 3mm;font-size:7.4mm;font-weight:800;line-height:1.1;display:flex;align-items:baseline;gap:1mm}
-.disc .price .a i{font-style:normal;font-size:3mm}
-.disc .price .b{background:rgba(255,255,255,.12);padding:0 2.6mm;font-size:2.4mm;font-weight:700;display:grid;place-items:center;color:var(--gold-l)}
-.disc .foot{position:absolute;left:8mm;bottom:7.4mm;text-align:left;direction:ltr;font-size:2.2mm;color:var(--lilac);line-height:1.6}
-.disc .foot b{display:block;font-size:3.2mm;color:#fff;font-weight:800;letter-spacing:.03em}
