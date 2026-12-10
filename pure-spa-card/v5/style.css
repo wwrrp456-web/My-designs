@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Tajawal:wght@300;400;500;700&display=swap');
+:root{
+  /* ألوان الهوية مأخوذة من الشعار فقط */
+  --deep:#74307c;    /* بنفسجي الشعار الداكن */
+  --violet:#a440a4;  /* بنفسجي متوسط */
+  --pink:#dca0d4;    /* وردي ليلكي */
+  --lilac:#e4cbe6;   /* لون خلفية الهوية */
+  --white:#ffffff;
+  --ink:var(--deep); --mauve:var(--deep); --gold:var(--pink); --paper:var(--lilac);
+}
+@page{size:90mm 55mm;margin:0}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#777}
+body{font-family:Tajawal,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.card{width:90mm;height:55mm;position:relative;overflow:hidden;break-after:page}
+.card:last-child{break-after:auto}
+.latin{font-family:'Cormorant Garamond',serif;font-weight:600}
+
+/* ========== الوجه الأمامي: الشخصية + هدوء ========== */
+.front{background:var(--lilac)}
+.front .hero{position:absolute;left:0;top:0;width:47mm;height:55mm;overflow:hidden;border-radius:0 23.5mm 23.5mm 0/0 27.5mm 27.5mm 0;box-shadow:.6mm 0 3mm rgba(116,48,124,.28)}
+.front .hero img{width:100%;height:100%;object-fit:cover;object-position:44% 0}
+.front .hero-line{position:absolute;left:0;top:0;width:49.4mm;height:55mm;border:.3mm solid var(--violet);border-left:0;border-radius:0 24.7mm 24.7mm 0/0 27.5mm 27.5mm 0}
+.front .info{position:absolute;right:0;top:0;width:41mm;height:55mm;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.front .mark{width:12.5mm}
+.front .name{margin-top:3.4mm;font-size:3.9mm;letter-spacing:.42em;padding-inline-start:.42em;color:var(--mauve);line-height:1}
+.front .rule{width:5mm;height:.3mm;background:var(--violet);margin:3.2mm 0 2.6mm}
+.front .sub{font-size:2.2mm;font-weight:400;color:var(--mauve);letter-spacing:.05em}
+
+/* ========== الوجه الخلفي: شبكة محسوبة (الوحدة = مم) ==========
+   البطاقة 90×55 | الهامش m=6 | منطقة المحتوى 78×43
+   كتلة QR: مربعان بعرض q=16.2 بينهما g=4  => عرض 36.4 (من x=6 إلى x=42.4)
+   الارتفاع: 2×(q + صف الاسم 3.3) + g = 43  => يملأ منطقة المحتوى تمامًا
+   الفاصل الذهبي عند x=46.4: فجوة g=4 على كل جانب منه
+   عمود المعلومات: من x=50.4 إلى x=84 (عرض 33.6) ومحاذاته لليمين عند x=84
+*/
+.back{--m:6mm;--q:16.2mm;--g:4mm;--lab:3.3mm;background:var(--ink);color:#fff;direction:rtl}
+.back .grid{position:absolute;left:var(--m);top:var(--m);display:grid;grid-template-columns:repeat(2,var(--q));column-gap:var(--g);row-gap:var(--g);direction:ltr}
+.back .cell{width:var(--q);height:calc(var(--q) + var(--lab));display:flex;flex-direction:column}
+.back .cell img.qr{width:var(--q);height:var(--q);display:block;object-fit:fill}
+.back .cell .h{height:var(--lab);padding-top:.8mm;display:flex;align-items:center;gap:.9mm;font-size:1.9mm;font-weight:500;color:var(--lilac);white-space:nowrap;line-height:1}
+.back .cell .h img{width:2.5mm;height:2.5mm;flex:none}
+.back .vline{position:absolute;left:calc(var(--m) + 2*var(--q) + var(--g) + var(--g));top:var(--m);bottom:var(--m);width:.2mm;background:var(--pink)}
+.back .col-info{position:absolute;right:var(--m);top:var(--m);bottom:var(--m);width:calc(90mm - var(--m) - (var(--m) + 2*var(--q) + 3*var(--g)));display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start}
+.back .badge{width:12mm;height:12mm;border-radius:50%;background:var(--lilac);border:.3mm solid var(--pink);display:grid;place-items:center}
+.back .badge img{width:7.4mm}
+.back .brand{margin-top:2.6mm;font-size:3.3mm;letter-spacing:.38em;color:var(--lilac);line-height:1}
+.back .rule{width:6mm;height:.25mm;background:var(--gold);margin-top:3mm}
+.back .lbl{font-size:2.2mm;font-weight:500;color:var(--pink);line-height:1;margin-bottom:1.4mm}
+.back .num{direction:ltr;font-size:4.15mm;font-weight:700;letter-spacing:.02em;line-height:1;white-space:nowrap}
+.back .city{margin-top:3mm;font-size:2.5mm;font-weight:400;color:var(--lilac);display:flex;align-items:center;gap:1mm;line-height:1;height:var(--lab);padding-top:.8mm}
+.back .city svg{width:2.4mm;height:2.4mm}
+.back .bottom{align-self:stretch}
