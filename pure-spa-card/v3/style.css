@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Tajawal:wght@300;400;500;700&display=swap');
+:root{
+  --ink:#24092f;        /* بنفسجي داكن جدًا (الخلفية الخلفية) */
+  --mauve:#752d7d;      /* بنفسجي الشعار */
+  --paper:#f5eff6;      /* ورق عاجي مائل للوردي */
+  --lilac:#dcc6e0;
+  --gold:#bf9b57;
+}
+@page{size:90mm 55mm;margin:0}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#777}
+body{font-family:Tajawal,sans-serif;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.card{width:90mm;height:55mm;position:relative;overflow:hidden;break-after:page}
+.card:last-child{break-after:auto}
+.latin{font-family:'Cormorant Garamond',serif;font-weight:600}
+
+/* ========== الوجه الأمامي: الشخصية + هدوء ========== */
+.front{background:radial-gradient(90% 100% at 80% 40%,#fbf7fb 0,var(--paper) 60%,#eadcee 100%)}
+.front .hero{position:absolute;left:0;top:0;width:47mm;height:55mm;overflow:hidden;border-radius:0 23.5mm 23.5mm 0/0 27.5mm 27.5mm 0;box-shadow:.6mm 0 3mm rgba(36,9,47,.18)}
+.front .hero img{width:100%;height:100%;object-fit:cover;object-position:44% 0}
+.front .hero-line{position:absolute;left:0;top:0;width:49.4mm;height:55mm;border:.25mm solid var(--gold);border-left:0;border-radius:0 24.7mm 24.7mm 0/0 27.5mm 27.5mm 0}
+.front .info{position:absolute;right:0;top:0;width:41mm;height:55mm;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.front .mark{width:12.5mm}
+.front .name{margin-top:3.4mm;font-size:3.9mm;letter-spacing:.42em;padding-inline-start:.42em;color:var(--mauve);line-height:1}
+.front .rule{width:5mm;height:.25mm;background:var(--gold);margin:3.2mm 0 2.6mm}
+.front .sub{font-size:2.2mm;font-weight:400;color:var(--mauve);letter-spacing:.05em}
+
+/* ========== الوجه الخلفي: معلومات بشبكة واضحة ========== */
+.back{background:var(--ink);color:#fff;direction:rtl}
+.back .col-info{position:absolute;right:7mm;top:6.5mm;bottom:6.5mm;width:36mm;display:flex;flex-direction:column;justify-content:space-between}
+.back .badge{width:12mm;height:12mm;border-radius:50%;overflow:hidden;border:.3mm solid var(--gold);background:#e8dccd}
+.back .badge img{width:100%;height:100%;object-fit:cover;object-position:46% 4%;transform:scale(1.9);transform-origin:50% 22%}
+.back .brand{margin-top:2.4mm;font-size:3.4mm;letter-spacing:.38em;color:var(--lilac);line-height:1}
+.back .rule{width:6mm;height:.25mm;background:var(--gold);margin-top:3.4mm}
+.back .lbl{font-size:2.2mm;font-weight:500;color:var(--gold);margin-bottom:1mm}
+.back .num{direction:ltr;text-align:right;font-size:4.15mm;font-weight:700;letter-spacing:.02em;line-height:1.1;white-space:nowrap}
+.back .city{margin-top:2.4mm;font-size:2.5mm;font-weight:400;color:var(--lilac);display:flex;align-items:center;gap:1mm}
+.back .city svg{width:2.4mm;height:2.4mm}
+
+.back .grid{position:absolute;left:7mm;top:6.5mm;bottom:6.5mm;width:37mm;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:2.4mm 2.4mm;direction:ltr}
+.back .cell{display:flex;flex-direction:column}
+.back .cell img.qr{width:100%;display:block}
+.back .cell .h{margin-top:.8mm;display:flex;align-items:center;gap:.9mm;font-size:1.9mm;font-weight:500;color:var(--lilac);white-space:nowrap}
+.back .cell .h img{width:2.5mm;height:2.5mm;flex:none}
+.back .vline{position:absolute;left:45.6mm;top:6.5mm;bottom:6.5mm;width:.2mm;background:rgba(191,155,87,.45)}
