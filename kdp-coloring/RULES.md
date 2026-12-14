@@ -65,18 +65,44 @@ Negative: `color, colour, grey, gradient, shading, shadow, hatching, crosshatch,
 | Criterion | Pts |
 |---|---|
 | Passes all hard rules first time (pages not needing regeneration / 40) | 15 |
-| Originality of concept and characters (not derivative of anything on the marketplace) | 20 |
+| Originality of concept and characters (not derivative of anything on the marketplace), documented per §9 | 20 |
 | Charm / appeal at a glance (shelf-appeal and thumbnail readability) | 20 |
 | Character & line consistency across the book | 15 |
 | Variety of composition across 40 pages | 10 |
 | Colourability for the target age (region sizes, no fiddly spots) | 10 |
 | Engineering finish: cover, spine math, print-safe layout, zero defects (layout engineer) | 10 |
-Any hard-rule violation in the delivered book is an automatic **−10 each**. A published defect (wrong spine, margin crossing, text artefact) is disqualifying for that book.
+Any hard-rule violation in the delivered book is an automatic **−10 each**. A published defect (wrong spine, margin crossing, text artefact) is disqualifying for that book. A §9 breach (copied/imitated content, missing originality file or provenance) is also disqualifying.
+
+## 9. Originality & IP protocol (binding; any breach = book rejected, not just penalised)
+Goal: nothing in our books may duplicate or closely imitate a competitor's characters, scenes, titles, or layouts, so no claim of copying can stand.
+
+**9.1 Generation rules**
+- Never name a franchise, brand, character, book, or living artist in a prompt, and never upload a competitor's image, screenshot, or page as a reference (no img2img, no "style reference" of marketplace books). Inputs are our own text and our own earlier pages only.
+- Characters are invented from our own concept sheet (§3). Each must have a unique combination of shape + accessory + name that we wrote ourselves.
+- Avoid the most saturated tropes as the *main hook*: generic "cute animal doing a human job", "cozy cuties" big-eyed mascots, unicorn/mermaid/princess sets, and the exact title patterns of current best-sellers. Use them only as a minor element, never as the book's concept.
+
+**9.2 Pre-flight before generating a book (the layout engineer does this and records it in `books/<slug>/originality.md`)**
+1. Concept search: web-search the book's core concept and each character name + description; list the closest 5 existing books/characters and write one line on how ours differs. If a close match exists, change the concept, not just the wording.
+2. Title/keyword search: the title, subtitle, and series name must not appear as an existing book title, trademark, or character name. Search marketplace results and the trademark databases (USPTO TESS / EUIPO) and note the result.
+3. Brand check: no logos, no readable names, no recognisable product designs inside any scene.
+
+**9.3 Per-page provenance (the illustrator logs this for every page)**
+`provenance.csv` columns: `page, tool, model/version, date, exact_prompt, seed_or_job_id, attempts`. Missing row = page not accepted. Prompts must contain no forbidden names (§9.1).
+
+**9.4 Post-generation similarity check (every page, before acceptance)**
+- Internal: `qa/check_page.py` rule R11 (no near-duplicate pages inside our own catalogue; run it across all books in the series, not only one).
+- External: reverse-image-search each *character sheet* and a sample of 8 pages per book (Google Lens / TinEye). Any visual match to a third-party image = regenerate with a different design. Record the result per book. **Limit:** this environment cannot run reverse-image search automatically, so a person must perform this step before upload; the engineer prepares the contact sheet for it.
+- Cross-book: characters must not repeat across our own books unless it is a deliberate series with a shared cast.
+
+**9.5 Disclosure & copyright page**
+- State that the illustrations were AI-generated when publishing on KDP (platform requirement). The copyright page text must match that declaration.
+- Never claim a registered trademark or a "®" for anything we have not registered.
 
 ## 8. Reporting format (every delivery)
 ```
 BOOK: <title>   BATCH: <page numbers>
 PASS n/N (checker)   Regenerated: <pages and why>   Blocked: <pages + rule codes>
+Provenance rows: <n>/<N>   Originality file: <path>   Reverse-image check: <done by whom | pending>
 Deviations from this file: <none | list>      AI disclosure: images are AI-generated (KDP requires declaring this at upload)
 ```
 Be literal and honest: report failures as failures. Do not claim PASS without having run the checker.
