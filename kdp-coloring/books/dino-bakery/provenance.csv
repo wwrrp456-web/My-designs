@@ -1,0 +1,2 @@
+page,tool,model_version,date,exact_prompt,seed_or_job_id,attempts,native_size,status
+sheet,Canva generate-image (MCP),not disclosed by tool,2026-12-14,"see character_sheet_prompt.txt (negatives folded into the prompt as 'Avoid:' since the tool has no negative field)",job AaJ2oWtvatLAJB20U5EalA / media MAHdvngJ8Aw,1,2720x1536,generated; preview reviewed at 198x112 only; full-res NOT retrieved (Canva create-design/export blocked: quota_cooldown; signed media URLs refuse resize)
