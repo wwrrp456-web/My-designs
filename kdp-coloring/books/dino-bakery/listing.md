@@ -8,7 +8,7 @@
 ## Format & cost (US, black ink, 8.5x11 = large trim)
 - 50 designs -> 102 pages -> spine 0.2297 in. Printing cost $2.84 flat (24-110 pages). Min list price = 2.84 / 0.60 = **$4.73**.
 - Margin per copy (60% x price - 2.84): $6.99 -> $1.35 | **$7.99 -> $1.95** | **$8.99 -> $2.55** | $9.99 -> $3.15 | $11.99 -> $4.35.
-- Plan: launch at $7.99 (>= $2 rule violated slightly: $1.95) -> recommended launch **$8.99 ($2.55)**; test $7.99 only if reviews are slow. Amazon fees on ads come on top; no sales data yet, so these are unit economics, not forecasts.
+- Plan: launch at **$8.99** (royalty $2.55, meets the >= $2 rule in RULES.md §10). $7.99 gives $1.95, which is below the rule, so use it only as a deliberate promotion. Ad costs come on top; no sales data exists yet, so these are unit economics, not forecasts.
 - Option: up to 54 designs (110 pages) costs the same to print.
 
 ## 7 backend keywords (<= 50 chars each; verify in Amazon search suggestions)
