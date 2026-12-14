@@ -1,0 +1,27 @@
+{
+ "slug": "_test_layout",
+ "title": "TEST BUILD Cozy Little Monsters",
+ "subtitle": "An Easy Coloring Book for Ages 4-8",
+ "author": "Publisher Name",
+ "year": 2026,
+ "pages_dir": "baseline",
+ "repeat_to": 50,
+ "colors": {
+  "bg": "#FFF3DC",
+  "spine": "#2A6070",
+  "spine_text": "#FFFFFF",
+  "title": "#2A6070",
+  "accent": "#E8833A"
+ },
+ "ai_note": "The illustrations in this book were generated with the assistance of artificial intelligence tools and reviewed and selected by the publisher.",
+ "back_headline": "50 Cozy Pages to Color!",
+ "back_blurb": "Big, friendly shapes made for little hands. Every picture is printed on its own page so markers will not bleed through. Perfect for quiet time, travel and rainy afternoons.",
+ "back_foot": "Single-sided pages - 8.5 x 11 in",
+ "spine_text": "TEST BUILD Cozy Little Monsters",
+ "allow_small_spine": false,
+ "back_bullets": [
+  "50 single-sided pages",
+  "Thick, easy outlines",
+  "Ages 4-8"
+ ]
+}
