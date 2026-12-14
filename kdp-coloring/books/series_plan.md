@@ -11,3 +11,15 @@
 | 10 | A-Z letters with safari animals | Large category (Dover, many 2-6 yr books) | Crowded; letters must be added in the layout stage (generator draws no text) | GO as ages 4-8 "letter + animal + scene" with clean font-outline letters |
 
 Open: Dino Bakery (this project) vs "dinosaurs left to the other project": keep as extra title only if its cast is clearly distinct from book 1's dinosaurs; user to decide.
+
+## Decisions received 2026-12-14 (user: "approve all ideas")
+1. Book 8 replaced (animals-in-jobs dropped: duplicates the published book).
+2. Book 7 = "Winter" for a January release; a separate Christmas/holiday edition is prepared BEFORE its 2027 season (target: art done by Aug 2027, uploaded early Sep). Today (14 Dec 2026) the Christmas peak is gone.
+3. Dino Bakery continues; its cast (Biscuit, Waffle, Pudding, Crumb, Sprinkle: chef/baker kit) must stay visually distinct from book 1's school dinosaurs.
+
+## New Book 8: social-emotional "feelings" book (working concept, title pending trademark check)
+- Why: parents and teachers buy SEL; demand visible (e.g. The Big Feelings Coloring Book, Crayola Today I Feel Animal Coloring Book, feelings printables), and it differentiates the catalogue (educational) from the animal-heavy books.
+- Hook to avoid the crowd: NOT animals and NOT monsters. Cast = five round "feeling friends" drawn as simple shapes with faces (cloud, drop, star, leaf, pebble); each page = one feeling + one calming action (deep breath, hug, counting, asking for help). Shape-based characters are original, easy to colour and avoid anatomy errors.
+- Text: short feeling words are added in the LAYOUT stage in a clean font (never drawn by the generator), a selling point over image-only books.
+- Alternatives checked and rejected: friendly robots (crowded; "Robot Friends" does everyday jobs), bedtime (Magic Paper: Good Night Animals, Dec 2025).
+- Avoid titles containing "Big Feelings" (existing book) and run the trademark check before choosing a title.
