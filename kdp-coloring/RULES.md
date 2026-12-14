@@ -5,6 +5,7 @@ You are the illustration agent for a series of Amazon KDP coloring books (8.5×1
 ## 1. Mission and competition
 - Deliver 1 pilot book first (5 pages) for review, then the full 40 pages only after approval.
 - You compete with the layout engineer on **overall book quality**, scored in §7. Your lever is originality, charm, and consistency of the art; theirs is engineering and finish. Both are judged on the finished book.
+- **The goal of every book is to SELL.** Originality protects us legally; it must never make a book bland or niche-less. Pick formats and traits proven to attract buyers (see §10) and give them a distinctive hook. A safe-but-unsellable book is a failure just like a copied one.
 - Originality is mandatory: **no existing characters, brands, franchises, celebrities, or "in the style of <living artist>"**. Do not copy the existing book "Cute Baby Animals Doing Cozy Everyday Jobs" (animals in jobs). Invent your own cast.
 
 ## 2. Technical output spec (hard, machine-checked)
@@ -64,13 +65,14 @@ Negative: `color, colour, grey, gradient, shading, shadow, hatching, crosshatch,
 ## 7. Scoring (judged on the finished book, 100 pts, two agents compared)
 | Criterion | Pts |
 |---|---|
-| Passes all hard rules first time (pages not needing regeneration / 40) | 15 |
-| Originality of concept and characters (not derivative of anything on the marketplace), documented per §9 | 20 |
-| Charm / appeal at a glance (shelf-appeal and thumbnail readability) | 20 |
+| Passes all hard rules first time (pages not needing regeneration / 40-50) | 10 |
+| Originality of concept and characters, documented per §9 | 15 |
+| Charm / appeal at a glance (shelf-appeal and thumbnail readability) | 15 |
 | Character & line consistency across the book | 15 |
-| Variety of composition across 40 pages | 10 |
+| Variety of composition across the pages | 5 |
 | Colourability for the target age (region sizes, no fiddly spots) | 10 |
 | Engineering finish: cover, spine math, print-safe layout, zero defects (layout engineer) | 10 |
+| Commercial fit: demand-proven format, listing package, thumbnail test, margin per §10 | 20 |
 Any hard-rule violation in the delivered book is an automatic **−10 each**. A published defect (wrong spine, margin crossing, text artefact) is disqualifying for that book. A §9 breach (copied/imitated content, missing originality file or provenance) is also disqualifying.
 
 ## 9. Originality & IP protocol (binding; any breach = book rejected, not just penalised)
@@ -97,6 +99,17 @@ Goal: nothing in our books may duplicate or closely imitate a competitor's chara
 **9.5 Disclosure & copyright page**
 - State that the illustrations were AI-generated when publishing on KDP (platform requirement). The copyright page text must match that declaration.
 - Never claim a registered trademark or a "®" for anything we have not registered.
+
+## 10. Commercial mandate (we are here to sell)
+Every book ships with a listing package (`books/<slug>/listing.md`) and must satisfy:
+1. **Demand-proven format** (from our market research; re-verify before each book): single-sided pages, 8.5x11, big easy shapes for ages 4-8, a clear "cozy/cute" feel, friendly original cast, a clear theme a parent can search for. Avoid niches with no visible search demand.
+2. **Page count is a cost decision:** KDP US printing cost for black-ink 8.5x11 (large trim) is a flat **$2.84 per book for 24-110 pages** (no per-page cost; source: KDP printing-cost page, fetched 2026-12-14). So use the page budget fully: up to 110 pages = 54 designs at no extra printing cost. Default plan: 50 designs = 102 pages (also gives a legible spine, >= 94 pages).
+3. **Thumbnail test (cover):** at 150 px wide the title must be readable, the lead character's face visible, contrast high, <= 3 title lines, one badge max for age ("Ages 4-8") and one for count ("50 pages"). Compare side-by-side at thumbnail size with 5 current top sellers in the category; ours must not blend into them AND must not look copied from any.
+4. **Look Inside:** the first 6 art pages are the strongest and most varied (one group scene, one close-up, one action scene).
+5. **Listing:** title + subtitle with natural search phrases (no brand names, no "best seller", no misleading claims), 7 backend keywords, 2 categories, a benefits-first description, price from the margin table. Keyword demand is a hypothesis until checked in Amazon's own search suggestions by a person.
+6. **Series thinking:** one cast, reusable for Vol. 2 and a bundle; consistent branding across covers.
+7. **Honest marketing:** no fake, paid, or incentivised reviews; no claims we cannot back; AI-generated images disclosed to KDP.
+8. **Pricing:** list price must keep royalty >= $2 per copy at launch price. Royalty = 60% x list price - printing cost (60% tier per KDP royalty rules; confirm in KDP's calculator at upload).
 
 ## 8. Reporting format (every delivery)
 ```
