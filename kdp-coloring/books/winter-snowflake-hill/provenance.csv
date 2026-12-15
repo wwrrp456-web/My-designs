@@ -1,0 +1,2 @@
+page,tool,model_version,date,exact_prompt,seed_or_job_id,attempts,native_size,status
+sheet,Canva generate-image (MCP),not disclosed,2026-12-15,see character_sheet_prompt.txt (negatives folded in as Avoid:),none (schema error: no jobId),2 (13:38Z and 16:23Z windows),n/a,FAILED both times; stopped per instruction, not retried
